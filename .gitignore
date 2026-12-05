@@ -1,0 +1,16 @@
+﻿# Systemowe
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Dane lokalne i sekrety
+.env
+.env.*
+*.key
